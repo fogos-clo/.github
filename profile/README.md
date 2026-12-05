@@ -19,6 +19,13 @@ Development for the Motorola moto g34 5G and moto g45 5G — codename `fogos` ba
 
 ---
 
+
+<div align="center">
+  
+# Status: On hold
+
+</div>
+
 ## Overview
 
 This organization brings together the complete source code ecosystem for **Android 17** across the **Motorola moto g34 5G and moto g45 5G**.
